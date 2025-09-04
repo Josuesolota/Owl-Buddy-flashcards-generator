@@ -1,1 +1,9 @@
-/.env
+# Ignorar variáveis de ambiente
+.env
+
+# Ignorar pastas de ambiente virtual
+venv/
+.venv/
+
+# Ignorar pastas de dependências
+node_modules/
